@@ -1,0 +1,19 @@
+# Ranks
+Rank shows responsibility. It’s the same in every corps, and it gets nobody out of lawn duty.
+
+:rank_recruit: **Recruit** is learning the job on calls led by others.
+:rank_private: **Private** is trained and can be sent on any call for their corps.
+:rank_corporal: **Corporal** mentors recruits and can run a small call.
+:rank_sergeant: **Sergeant** leads the crew and reports back to Dispatch.
+:rank_lieutenant: **Lieutenant** plans larger jobs and stands in for the Captain.
+:rank_captain: **Captain** commands a corps.
+:rank_director: **Director** sits on the Council and answers for the whole org.
+
+# Corps
+:jims_medical: **Medical** treats, revives and recovers people.
+:jims_security: **Security** protects crews and leads offensive operations.
+:jims_transport: **Transport** moves people, cargo and gear.
+:jims_engineering: **Engineering** refuels, repairs and restarts ships.
+:jims_command: **Command** runs dispatch, training and events.
+
+**Allies** are friends of the org. No rank, and no duties beyond being decent company.

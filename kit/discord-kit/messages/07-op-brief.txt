@@ -1,0 +1,12 @@
+# Operation: [name] :jims_security:
+**When:** [day, time and time zone]
+**Meet at:** [station and hangar area]
+**Lead:** [name]
+**Objective:** [one sentence]
+**We need:** [2 medics, 4 security, 1 pilot]
+**Bring:** [ships, armour, spare trousers]
+**Voice channel:** Operations
+
+Approved by the Council on [date]. Taking part is your choice, and nobody will think less of you for sitting it out.
+
+React :jims_aye: if you’re in, or :jims_nah: if you can’t make it.

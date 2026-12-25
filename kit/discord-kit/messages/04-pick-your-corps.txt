@@ -1,0 +1,10 @@
+# Pick your corps
+React below with your corps. You can work with any of them, and you can ask to transfer later.
+
+:jims_medical: **Medical**, if you run towards the screaming
+:jims_security: **Security**, if you’d like a word with whoever caused it
+:jims_transport: **Transport**, if you own something with a big ramp
+:jims_engineering: **Engineering**, if you’ve ever said “she’ll be right” and been right
+:jims_command: **Command**, if you enjoy telling people where to go
+
+Mowing the lawns on Orison is shared by all five. Which corps owns it remains disputed.
