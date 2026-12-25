@@ -24,7 +24,14 @@
 @media(max-height:620px){.gate #gate{place-items:start center}}
 @media print{.sitebar,.side,.find,#gate,#kboot{display:none!important}#app{display:block}}
 .cp .fill{object-position:0 50%}.kg+.ks{margin-top:clamp(40px,4vw,60px)}
-@media(min-width:1101px){.rk b{min-height:2.8em}}
+
 .gate .sitebar{position:fixed;inset:0 0 auto;z-index:51}#gate h1{font-size:clamp(25px,2.1vw,31px)}
 @media(min-width:701px){.kit>.sitebar{position:sticky;top:0;z-index:8}.gate .kit>.sitebar{position:fixed;z-index:51}html{scroll-padding-top:150px}.find{top:56px}#res{max-height:calc(100vh - 170px)}}@media(min-width:1001px){.side nav{top:56px;max-height:calc(100vh - 56px)}}
 .kit .lede+.em1{margin-top:26px}@media(max-width:700px){.kit .kg.two{grid-template-columns:minmax(0,1fr)}}
+.find .fm{margin-left:auto}.find select{font:inherit;padding:11px 12px;background:#10161d;color:var(--bone);border:1px solid #4a5968}#fmsay{padding:10px clamp(20px,3vw,56px);background:#0F1C31;color:#c4d8ef}.gets a small,.quick small{font-size:13px;font-weight:400;opacity:.85;margin-left:3px;white-space:nowrap}.shelf{margin:0 0 18px}.cards+.shelf{margin-top:-10px}
+.kit .kg.rk{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px}.rk .t{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 18px;align-content:start}.rk .pv{grid-row:1/3}.kit .rk b{min-height:0;margin-top:6px;font-size:19px}.kit .kg.rk p.gets{flex-direction:column;align-items:flex-start;margin-top:2px}
+@media(max-width:700px){.find{gap:9px}.find select{max-width:106px}}
+@media(min-width:1001px){.side nav{padding:14px 0 18px}.side h2{margin:12px 0 2px;font-size:14px}.side a{padding:5px 28px;font-size:16px}#out{margin-top:14px;padding:6px 14px}}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,194px),1fr))}.cards b{font-size:18px}.cards a>span:last-child{font-size:16px}.cp{height:118px}.cp .slide{height:90px}.cp .emo{width:54px;height:54px}.cp .pt{height:84px}.cp{gap:7px}
+@media(max-width:560px){.cards{grid-template-columns:1fr 1fr}.cp{height:104px;gap:5px}.cp .slide{height:74px}.cp .emo{width:42px;height:42px}.cp .pt{height:62px}}
+@media(min-width:1001px){.side a{padding:4px 28px}}.chl{gap:5px;font-size:15px}.chl i{min-width:150px;padding:3px 12px}
