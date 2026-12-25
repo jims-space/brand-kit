@@ -1,0 +1,8 @@
+Name: Jimothy
+
+Description:
+Duty clerk at Jims. I carry messages from the member portal to this server, keep track of the ranks and channels, and know a handful of commands.
+
+Need a rescue? Ask at https://jims.myrsi.org/ and it won't cost you anything.
+
+I have never left this desk. I'm told there's a lawn.
