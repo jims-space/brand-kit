@@ -35,3 +35,4 @@
 .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,194px),1fr))}.cards b{font-size:18px}.cards a>span:last-child{font-size:16px}.cp{height:118px}.cp .slide{height:90px}.cp .emo{width:54px;height:54px}.cp .pt{height:84px}.cp{gap:7px}
 @media(max-width:560px){.cards{grid-template-columns:1fr 1fr}.cp{height:104px;gap:5px}.cp .slide{height:74px}.cp .emo{width:42px;height:42px}.cp .pt{height:62px}}
 @media(min-width:1001px){.side a{padding:4px 28px}}.chl{gap:5px;font-size:15px}.chl i{min-width:150px;padding:3px 12px}
+#bot .btn{border:0;font:600 17px/1.3 var(--text)}@media(max-width:700px){#bot .t:last-child{grid-column:1/-1}}
