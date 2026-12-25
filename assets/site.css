@@ -123,3 +123,4 @@ body{--star:var(--blue)}.pale{--star:#2a5f9c}
 @media(max-width:1100px){.acad{grid-template-columns:minmax(0,1fr)}.syl{order:0}}
 .film-in{max-width:1500px}
 .ahead{padding-top:140px;padding-bottom:36px}.ahead h1{font-size:clamp(38px,4vw,62px)}@media(max-width:900px){.ahead{padding-top:120px}}
+.rd{display:inline-block;position:relative;width:var(--w);height:.86em;vertical-align:-.1em;background:#D8D6CC;margin-left:.06em;overflow:hidden}.rd:after{content:"Nice try";position:absolute;inset:0;display:grid;place-items:center;font:600 min(.42em,17px)/1 Saira,sans-serif;color:#14181C;opacity:0;transition:opacity .15s;white-space:nowrap}.rd:hover:after{opacity:1}p .rd:after{content:"No";font-size:.7em}
