@@ -1,6 +1,6 @@
 # Jims brand kit
 
-Logos, colours, ranks, patches, Discord and YouTube art, posters, wallpapers and signs, with a page to download them from.
+Logos, colours, ranks, patches, Discord and YouTube art, posters, wallpapers and signs, with pages to download them from: `index.html`, `emoji.html` for emoji and stickers, and `discord.html` for setting up the server.
 
 Live at https://jims-space.github.io/brand-kit/
 
