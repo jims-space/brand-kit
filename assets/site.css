@@ -81,3 +81,4 @@ body{--star:var(--blue)}.pale{--star:#2a5f9c}
 @media(max-width:900px){.two2{grid-template-columns:1fr}.em1{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.strip{height:auto;min-height:80px}.msg summary{flex-direction:column;gap:4px}}
 .nh+.em1,.nh+.two2,.nh+.chs,.nh+.tw,.nh+.msg,.nh+.rows{margin-top:clamp(30px,3vw,50px)}.kh+.pr{margin-top:22px}
 @media(min-width:1101px){.em1.r8{grid-template-columns:repeat(8,minmax(0,1fr))}}
+.sqi .pv{background:none;border:0;padding:0}.sqi img{width:100%;height:auto;border-radius:26%}
