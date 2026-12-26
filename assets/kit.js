@@ -37,7 +37,7 @@
   const plain = s => s.toLowerCase().replace(/[’']/g, '');
   const rows = D.files.map(f => { const [p] = f[1].split(/[#?]/); return { f, name: plain(f[0]), all: plain([f[0], D.pages[p] || '', D.words[p] || '', f[4]].join(' ')) }; });
   const up = document.body.dataset.up;
-  const link = p => { if (/^https/.test(p)) return p; if (D.folders.includes(p)) return up + p + '/'; const [a, h] = p.split('#'), [b, q] = a.split('?'); return up + b + '.html' + (q ? '?kind=' + q : '') + (h ? '#' + h : ''); };
+  const link = p => { if (/^(https:|\/)/.test(p)) return p; if (D.folders.includes(p)) return up + p + '/'; const [a, h] = p.split('#'), [b, q] = a.split('?'); return up + b + '.html' + (q ? '?kind=' + q : '') + (h ? '#' + h : ''); };
   const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x) n.textContent = x; return n; };
   const find = () => {
     const w = plain(box.value).split(/\s+/).filter(Boolean); out.textContent = ''; out.hidden = !w.length; if (!w.length) return;
