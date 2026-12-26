@@ -2,7 +2,7 @@
 
 Logos, colours, ranks, patches, Discord and YouTube art, posters, wallpapers and signs, with pages to download them from: one page per thing. The password is `jims`. It keeps nothing safe, it is just funny.
 
-Live at https://jims-space.github.io/brand-kit/
+Live at https://jims.space/brand-kit/
 
 ## Changing it
 
